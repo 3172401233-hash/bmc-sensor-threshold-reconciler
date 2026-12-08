@@ -1,0 +1,615 @@
+{
+  "schema": "bmc-rack-reconciler/2",
+  "clock": {
+    "mode": "explicit",
+    "offsets": {
+      "bmc-node-1": 6.0,
+      "bmc-node-2": -5.0,
+      "bmc-node-3": 3.0,
+      "bmc-node-4": -2.0,
+      "bmc-node-5": 4.0,
+      "bmc-rack": 1.5,
+      "bmc-rmc": -8.0
+    },
+    "residual_seconds": 0.0
+  },
+  "config": {
+    "stale_after_seconds": 8.0,
+    "critical_confirm_seconds": 1.0,
+    "warning_confirm_seconds": 3.0,
+    "release_confirm_seconds": 2.0,
+    "severe_margin_c": 5.0,
+    "unknown_action": "watch",
+    "shutdown_dwell_seconds": 30.0,
+    "correlation_window_seconds": 12.0,
+    "common_min_nodes": 4,
+    "common_ratio": 0.25,
+    "onset_spread_seconds": 6.0,
+    "common_hold_seconds": 6.0,
+    "common_require_inlet": false,
+    "coalesce_min_nodes": 2,
+    "control_max_messages_per_window": 32,
+    "control_window_seconds": 1.0,
+    "history_per_node": 32,
+    "action_log_limit": 200000,
+    "clock_sync": "explicit",
+    "clock_cluster_gap_seconds": 20.0,
+    "clock_offsets": {
+      "bmc-rack": 1.5,
+      "bmc-rmc": -8.0,
+      "bmc-node-1": 6.0,
+      "bmc-node-2": -5.0,
+      "bmc-node-3": 3.0,
+      "bmc-node-4": -2.0,
+      "bmc-node-5": 4.0
+    },
+    "expected_nodes": null,
+    "latency_budget_seconds": 2.0,
+    "replay_bucket_seconds": 1.0
+  },
+  "actions": [
+    {
+      "message_id": 1,
+      "kind": "THROTTLE",
+      "phase": "trigger",
+      "at": "2026-12-09T00:00:16Z",
+      "rack_id": "rack-0",
+      "scope": "node",
+      "targets": [
+        "node-1"
+      ],
+      "reason": "node-1 thermal protection for cpu_temp,mem_temp,psu_temp (level=CRITICAL): cpu_temp,mem_temp,psu_temp",
+      "evidence": [
+        {
+          "channel": "bmc-rmc",
+          "type": "alarm",
+          "at": "2026-12-09T00:00:16Z",
+          "health": "CRITICAL",
+          "reason": "bmc_alarm:critical",
+          "alarm_id": "rmc-n1-crit"
+        },
+        {
+          "channel": "bmc-node-1",
+          "type": "reading",
+          "at": "2026-12-09T00:00:16Z",
+          "health": "CRITICAL",
+          "reason": "above_critical",
+          "detail": {
+            "raw_value": 87.0,
+            "raw_unit": "C",
+            "converted_value": 87.0,
+            "threshold_unit": "C",
+            "version": "v1",
+            "warning": 75.0,
+            "critical": 85.0,
+            "channel": "bmc-node-1",
+            "margin_above_critical": 2.0
+          }
+        },
+        {
+          "channel": "bmc-node-1",
+          "type": "reading",
+          "at": "2026-12-09T00:00:16Z",
+          "health": "CRITICAL",
+          "reason": "above_critical",
+          "detail": {
+            "raw_value": 78.0,
+            "raw_unit": "C",
+            "converted_value": 78.0,
+            "threshold_unit": "C",
+            "version": "v1",
+            "warning": 60.0,
+            "critical": 75.0,
+            "channel": "bmc-node-1",
+            "margin_above_critical": 3.0
+          }
+        }
+      ],
+      "latency_seconds": 1.0,
+      "detail": {
+        "node_reason": "node-1 thermal protection for cpu_temp,mem_temp,psu_temp (level=CRITICAL): cpu_temp,mem_temp,psu_temp"
+      }
+    },
+    {
+      "message_id": 2,
+      "kind": "THROTTLE",
+      "phase": "release",
+      "at": "2026-12-09T00:00:44Z",
+      "rack_id": "rack-0",
+      "scope": "node",
+      "targets": [
+        "node-1"
+      ],
+      "reason": "node-1 temperature returned to normal for 2.0s; releasing throttle",
+      "evidence": [],
+      "latency_seconds": null,
+      "detail": {
+        "node_reason": "node-1 temperature returned to normal for 2.0s; releasing throttle"
+      }
+    },
+    {
+      "message_id": 3,
+      "kind": "THROTTLE",
+      "phase": "trigger",
+      "at": "2026-12-09T00:01:00Z",
+      "rack_id": "rack-0",
+      "scope": "node",
+      "targets": [
+        "node-2"
+      ],
+      "reason": "node-2 thermal protection for cpu_temp,mem_temp,psu_temp (level=CRITICAL): cpu_temp,mem_temp,psu_temp",
+      "evidence": [
+        {
+          "channel": "bmc-node-2",
+          "type": "reading",
+          "at": "2026-12-09T00:01:00Z",
+          "health": "CRITICAL",
+          "reason": "above_critical",
+          "detail": {
+            "raw_value": 96.0,
+            "raw_unit": "C",
+            "converted_value": 96.0,
+            "threshold_unit": "C",
+            "version": "v1",
+            "warning": 80.0,
+            "critical": 90.0,
+            "channel": "bmc-node-2",
+            "margin_above_critical": 6.0
+          }
+        },
+        {
+          "channel": "bmc-node-2",
+          "type": "reading",
+          "at": "2026-12-09T00:01:00Z",
+          "health": "CRITICAL",
+          "reason": "above_critical",
+          "detail": {
+            "raw_value": 89.0,
+            "raw_unit": "C",
+            "converted_value": 89.0,
+            "threshold_unit": "C",
+            "version": "v1",
+            "warning": 75.0,
+            "critical": 85.0,
+            "channel": "bmc-node-2",
+            "margin_above_critical": 4.0
+          }
+        },
+        {
+          "channel": "bmc-node-2",
+          "type": "reading",
+          "at": "2026-12-09T00:01:00Z",
+          "health": "CRITICAL",
+          "reason": "above_critical",
+          "detail": {
+            "raw_value": 79.0,
+            "raw_unit": "C",
+            "converted_value": 79.0,
+            "threshold_unit": "C",
+            "version": "v1",
+            "warning": 60.0,
+            "critical": 75.0,
+            "channel": "bmc-node-2",
+            "margin_above_critical": 4.0
+          }
+        }
+      ],
+      "latency_seconds": 0.0,
+      "detail": {
+        "node_reason": "node-2 thermal protection for cpu_temp,mem_temp,psu_temp (level=CRITICAL): cpu_temp,mem_temp,psu_temp"
+      }
+    },
+    {
+      "message_id": 4,
+      "kind": "THROTTLE",
+      "phase": "release",
+      "at": "2026-12-09T00:01:13Z",
+      "rack_id": "rack-0",
+      "scope": "node",
+      "targets": [
+        "node-2"
+      ],
+      "reason": "node-2 temperature returned to normal for 2.0s; releasing throttle",
+      "evidence": [],
+      "latency_seconds": null,
+      "detail": {
+        "node_reason": "node-2 temperature returned to normal for 2.0s; releasing throttle"
+      }
+    }
+  ],
+  "control_messages": [
+    {
+      "message_id": 1,
+      "kind": "THROTTLE",
+      "phase": "trigger",
+      "at": "2026-12-09T00:00:16Z",
+      "rack_id": "rack-0",
+      "scope": "node",
+      "targets": [
+        "node-1"
+      ],
+      "reason": "node-1 thermal protection for cpu_temp,mem_temp,psu_temp (level=CRITICAL): cpu_temp,mem_temp,psu_temp",
+      "evidence": [
+        {
+          "channel": "bmc-rmc",
+          "type": "alarm",
+          "at": "2026-12-09T00:00:16Z",
+          "health": "CRITICAL",
+          "reason": "bmc_alarm:critical",
+          "alarm_id": "rmc-n1-crit"
+        },
+        {
+          "channel": "bmc-node-1",
+          "type": "reading",
+          "at": "2026-12-09T00:00:16Z",
+          "health": "CRITICAL",
+          "reason": "above_critical",
+          "detail": {
+            "raw_value": 87.0,
+            "raw_unit": "C",
+            "converted_value": 87.0,
+            "threshold_unit": "C",
+            "version": "v1",
+            "warning": 75.0,
+            "critical": 85.0,
+            "channel": "bmc-node-1",
+            "margin_above_critical": 2.0
+          }
+        },
+        {
+          "channel": "bmc-node-1",
+          "type": "reading",
+          "at": "2026-12-09T00:00:16Z",
+          "health": "CRITICAL",
+          "reason": "above_critical",
+          "detail": {
+            "raw_value": 78.0,
+            "raw_unit": "C",
+            "converted_value": 78.0,
+            "threshold_unit": "C",
+            "version": "v1",
+            "warning": 60.0,
+            "critical": 75.0,
+            "channel": "bmc-node-1",
+            "margin_above_critical": 3.0
+          }
+        }
+      ],
+      "latency_seconds": 1.0,
+      "detail": {
+        "node_reason": "node-1 thermal protection for cpu_temp,mem_temp,psu_temp (level=CRITICAL): cpu_temp,mem_temp,psu_temp"
+      }
+    },
+    {
+      "message_id": 2,
+      "kind": "THROTTLE",
+      "phase": "release",
+      "at": "2026-12-09T00:00:44Z",
+      "rack_id": "rack-0",
+      "scope": "node",
+      "targets": [
+        "node-1"
+      ],
+      "reason": "node-1 temperature returned to normal for 2.0s; releasing throttle",
+      "evidence": [],
+      "latency_seconds": null,
+      "detail": {
+        "node_reason": "node-1 temperature returned to normal for 2.0s; releasing throttle"
+      }
+    },
+    {
+      "message_id": 3,
+      "kind": "THROTTLE",
+      "phase": "trigger",
+      "at": "2026-12-09T00:01:00Z",
+      "rack_id": "rack-0",
+      "scope": "node",
+      "targets": [
+        "node-2"
+      ],
+      "reason": "node-2 thermal protection for cpu_temp,mem_temp,psu_temp (level=CRITICAL): cpu_temp,mem_temp,psu_temp",
+      "evidence": [
+        {
+          "channel": "bmc-node-2",
+          "type": "reading",
+          "at": "2026-12-09T00:01:00Z",
+          "health": "CRITICAL",
+          "reason": "above_critical",
+          "detail": {
+            "raw_value": 96.0,
+            "raw_unit": "C",
+            "converted_value": 96.0,
+            "threshold_unit": "C",
+            "version": "v1",
+            "warning": 80.0,
+            "critical": 90.0,
+            "channel": "bmc-node-2",
+            "margin_above_critical": 6.0
+          }
+        },
+        {
+          "channel": "bmc-node-2",
+          "type": "reading",
+          "at": "2026-12-09T00:01:00Z",
+          "health": "CRITICAL",
+          "reason": "above_critical",
+          "detail": {
+            "raw_value": 89.0,
+            "raw_unit": "C",
+            "converted_value": 89.0,
+            "threshold_unit": "C",
+            "version": "v1",
+            "warning": 75.0,
+            "critical": 85.0,
+            "channel": "bmc-node-2",
+            "margin_above_critical": 4.0
+          }
+        },
+        {
+          "channel": "bmc-node-2",
+          "type": "reading",
+          "at": "2026-12-09T00:01:00Z",
+          "health": "CRITICAL",
+          "reason": "above_critical",
+          "detail": {
+            "raw_value": 79.0,
+            "raw_unit": "C",
+            "converted_value": 79.0,
+            "threshold_unit": "C",
+            "version": "v1",
+            "warning": 60.0,
+            "critical": 75.0,
+            "channel": "bmc-node-2",
+            "margin_above_critical": 4.0
+          }
+        }
+      ],
+      "latency_seconds": 0.0,
+      "detail": {
+        "node_reason": "node-2 thermal protection for cpu_temp,mem_temp,psu_temp (level=CRITICAL): cpu_temp,mem_temp,psu_temp"
+      }
+    },
+    {
+      "message_id": 4,
+      "kind": "THROTTLE",
+      "phase": "release",
+      "at": "2026-12-09T00:01:13Z",
+      "rack_id": "rack-0",
+      "scope": "node",
+      "targets": [
+        "node-2"
+      ],
+      "reason": "node-2 temperature returned to normal for 2.0s; releasing throttle",
+      "evidence": [],
+      "latency_seconds": null,
+      "detail": {
+        "node_reason": "node-2 temperature returned to normal for 2.0s; releasing throttle"
+      }
+    }
+  ],
+  "notes": [
+    {
+      "kind": "rack_common_transient_watch",
+      "at": "2026-12-09T00:00:51Z",
+      "rack_id": "rack-0",
+      "node_id": null,
+      "sensor": null,
+      "bmc_id": null,
+      "message": "common-mode thermal rise across 4 nodes; per-node throttle requests are correlated and held for debounce",
+      "detail": {
+        "participants": [
+          "node-2",
+          "node-3",
+          "node-4",
+          "node-5"
+        ],
+        "spread_seconds": 0.0,
+        "inlet_level": "CRITICAL",
+        "pattern_reason": "4 nodes onset within 6.0s (spread 0.0s), inlet=CRITICAL"
+      }
+    },
+    {
+      "kind": "common_transient_cancelled",
+      "at": "2026-12-09T00:00:55Z",
+      "rack_id": "rack-0",
+      "node_id": "node-2",
+      "sensor": null,
+      "bmc_id": null,
+      "message": "short common-mode rise on node-2 ended before the debounce hold; no protection action emitted",
+      "detail": {
+        "node_id": "node-2"
+      }
+    },
+    {
+      "kind": "common_transient_cancelled",
+      "at": "2026-12-09T00:00:55Z",
+      "rack_id": "rack-0",
+      "node_id": "node-3",
+      "sensor": null,
+      "bmc_id": null,
+      "message": "short common-mode rise on node-3 ended before the debounce hold; no protection action emitted",
+      "detail": {
+        "node_id": "node-3"
+      }
+    },
+    {
+      "kind": "common_transient_cancelled",
+      "at": "2026-12-09T00:00:55Z",
+      "rack_id": "rack-0",
+      "node_id": "node-4",
+      "sensor": null,
+      "bmc_id": null,
+      "message": "short common-mode rise on node-4 ended before the debounce hold; no protection action emitted",
+      "detail": {
+        "node_id": "node-4"
+      }
+    },
+    {
+      "kind": "common_transient_cancelled",
+      "at": "2026-12-09T00:00:55Z",
+      "rack_id": "rack-0",
+      "node_id": "node-5",
+      "sensor": null,
+      "bmc_id": null,
+      "message": "short common-mode rise on node-5 ended before the debounce hold; no protection action emitted",
+      "detail": {
+        "node_id": "node-5"
+      }
+    }
+  ],
+  "nodes": [
+    {
+      "rack_id": "rack-0",
+      "node_id": "node-1",
+      "health": "OK",
+      "strong": false,
+      "inferred_masked": false,
+      "emitted_tier": 0,
+      "shutdown_latched": false,
+      "held": false,
+      "critical_sensors": [],
+      "warning_sensors": [],
+      "unknown_sensors": [],
+      "sensor_health": {
+        "cpu_temp": "OK",
+        "mem_temp": "OK",
+        "psu_temp": "OK"
+      }
+    },
+    {
+      "rack_id": "rack-0",
+      "node_id": "node-2",
+      "health": "OK",
+      "strong": false,
+      "inferred_masked": false,
+      "emitted_tier": 0,
+      "shutdown_latched": false,
+      "held": false,
+      "critical_sensors": [],
+      "warning_sensors": [],
+      "unknown_sensors": [],
+      "sensor_health": {
+        "cpu_temp": "OK",
+        "mem_temp": "OK",
+        "psu_temp": "OK"
+      }
+    },
+    {
+      "rack_id": "rack-0",
+      "node_id": "node-3",
+      "health": "OK",
+      "strong": false,
+      "inferred_masked": false,
+      "emitted_tier": 0,
+      "shutdown_latched": false,
+      "held": false,
+      "critical_sensors": [],
+      "warning_sensors": [],
+      "unknown_sensors": [],
+      "sensor_health": {
+        "cpu_temp": "OK",
+        "mem_temp": "OK",
+        "psu_temp": "OK"
+      }
+    },
+    {
+      "rack_id": "rack-0",
+      "node_id": "node-4",
+      "health": "OK",
+      "strong": false,
+      "inferred_masked": false,
+      "emitted_tier": 0,
+      "shutdown_latched": false,
+      "held": false,
+      "critical_sensors": [],
+      "warning_sensors": [],
+      "unknown_sensors": [],
+      "sensor_health": {
+        "cpu_temp": "OK",
+        "mem_temp": "OK",
+        "psu_temp": "OK"
+      }
+    },
+    {
+      "rack_id": "rack-0",
+      "node_id": "node-5",
+      "health": "OK",
+      "strong": false,
+      "inferred_masked": false,
+      "emitted_tier": 0,
+      "shutdown_latched": false,
+      "held": false,
+      "critical_sensors": [],
+      "warning_sensors": [],
+      "unknown_sensors": [],
+      "sensor_health": {
+        "cpu_temp": "OK",
+        "mem_temp": "OK",
+        "psu_temp": "OK"
+      }
+    },
+    {
+      "rack_id": "rack-0",
+      "node_id": "rack",
+      "health": "OK",
+      "strong": false,
+      "inferred_masked": false,
+      "emitted_tier": 0,
+      "shutdown_latched": false,
+      "held": false,
+      "critical_sensors": [],
+      "warning_sensors": [],
+      "unknown_sensors": [],
+      "sensor_health": {
+        "inlet_temp": "OK"
+      }
+    }
+  ],
+  "rack_patterns": {
+    "rack-0": {
+      "common_mode": false,
+      "participants": [],
+      "spread_seconds": 0.0,
+      "inlet_level": "OK",
+      "reason": "insufficient_correlated_nodes"
+    }
+  },
+  "intervals": [
+    {
+      "node": "rack-0|node-1",
+      "start": "2026-12-09T00:00:16Z",
+      "end": "2026-12-09T00:00:44Z",
+      "shutdown": false
+    },
+    {
+      "node": "rack-0|node-2",
+      "start": "2026-12-09T00:01:00Z",
+      "end": "2026-12-09T00:01:13Z",
+      "shutdown": false
+    }
+  ],
+  "budget": {
+    "control_messages": 4,
+    "max_messages_per_window": 1,
+    "quota_per_window": 32,
+    "coalesced_groups": 0,
+    "budget_merges": 0,
+    "cancelled_common_holds": 4,
+    "retained_state_records": 231,
+    "tracked_nodes": 6,
+    "tracked_sensors": 16
+  },
+  "summary": {
+    "events_seen": 1234,
+    "nodes": 6,
+    "sensors": 16,
+    "control_messages": 4,
+    "trigger_messages": 2,
+    "throttle_triggers": 2,
+    "shutdown_triggers": 0,
+    "releases": 2,
+    "common_transient_cancellations": 4,
+    "stale_recoveries": 0,
+    "unit_issues": 0
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "config": {
+    "slice_seconds": 5.0,
+    "critical_dwell_seconds": 20.0,
+    "stale_after_seconds": 15.0,
+    "unknown_action": "throttle"
+  },
+  "events": [
+    {"type": "reading", "sensor": "cpu_temp", "ts": "2026-12-07T00:02:05Z", "value": 96, "unit": "C", "quality": "good"},
+    {"type": "threshold", "sensor": "cpu_temp", "version": "v2", "effective_at": "2026-12-07T00:02:00Z", "warning": 85, "critical": 95, "unit": "C"},
+    {"type": "alarm", "sensor": "inlet_temp", "ts": "2026-12-07T00:01:15Z", "severity": "critical", "alarm_id": "inlet-ep-2"},
+    {"type": "reading", "sensor": "cpu_temp", "ts": "2026-12-07T00:01:10Z", "value": 100, "unit": "rpm", "quality": "good"},
+    {"type": "reading", "sensor": "cpu_temp", "ts": "2026-12-07T00:01:05Z", "value": 212, "unit": "F", "quality": "good"},
+    {"type": "reading", "sensor": "inlet_temp", "ts": "2026-12-07T00:01:00Z", "value": 30, "unit": "C", "quality": "good"},
+    {"type": "reading", "sensor": "inlet_temp", "ts": "2026-12-07T00:00:55Z", "value": 46, "unit": "C", "quality": "good"},
+    {"type": "reading", "sensor": "inlet_temp", "ts": "2026-12-07T00:00:50Z", "value": 47, "unit": "C", "quality": "good"},
+    {"type": "reading", "sensor": "inlet_temp", "ts": "2026-12-07T00:00:45Z", "value": 48, "unit": "C", "quality": "good"},
+    {"type": "reading", "sensor": "inlet_temp", "ts": "2026-12-07T00:00:40Z", "value": 47, "unit": "C", "quality": "good"},
+    {"type": "reading", "sensor": "inlet_temp", "ts": "2026-12-07T00:00:35Z", "value": 46, "unit": "C", "quality": "good"},
+    {"type": "reading", "sensor": "inlet_temp", "ts": "2026-12-07T00:00:30Z", "value": 38, "unit": "C", "quality": "good"},
+    {"type": "alarm", "sensor": "cpu_temp", "ts": "2026-12-07T00:00:28Z", "severity": "recovery", "alarm_id": "cpu-ep-1"},
+    {"type": "reading", "sensor": "cpu_temp", "ts": "2026-12-07T00:00:25Z", "value": 68, "unit": "C", "quality": "good"},
+    {"type": "reading", "sensor": "cpu_temp", "ts": "2026-12-07T00:00:20Z", "value": 93, "unit": "C", "quality": "good"},
+    {"type": "alarm", "sensor": "cpu_temp", "ts": "2026-12-07T00:00:15Z", "severity": "critical", "alarm_id": "cpu-ep-1"},
+    {"type": "reading", "sensor": "cpu_temp", "ts": "2026-12-07T00:00:15Z", "value": 91, "unit": "C", "quality": "good"},
+    {"type": "alarm", "sensor": "cpu_temp", "ts": "2026-12-07T00:00:10Z", "severity": "warning", "alarm_id": "cpu-ep-1"},
+    {"type": "reading", "sensor": "cpu_temp", "ts": "2026-12-07T00:00:10Z", "value": 82, "unit": "C", "quality": "good"},
+    {"type": "reading", "sensor": "inlet_temp", "ts": "2026-12-07T00:00:05Z", "value": 27, "unit": "C", "quality": "good"},
+    {"type": "reading", "sensor": "cpu_temp", "ts": "2026-12-07T00:00:05Z", "value": 55, "unit": "C", "quality": "good"},
+    {"type": "reading", "sensor": "inlet_temp", "ts": "2026-12-07T00:00:00Z", "value": 26, "unit": "C", "quality": "good"},
+    {"type": "reading", "sensor": "cpu_temp", "ts": "2026-12-07T00:00:00Z", "value": 42, "unit": "C", "quality": "good"},
+    {"type": "threshold", "sensor": "psu_temp", "version": "v1", "effective_at": "2026-12-07T00:00:00Z", "warning": 60, "critical": 75, "unit": "C"},
+    {"type": "threshold", "sensor": "inlet_temp", "version": "v1", "effective_at": "2026-12-07T00:00:00Z", "warning": 35, "critical": 45, "unit": "C"},
+    {"type": "threshold", "sensor": "cpu_temp", "version": "v1", "effective_at": "2026-12-07T00:00:00Z", "warning": 80, "critical": 90, "unit": "C"}
+  ]
+}

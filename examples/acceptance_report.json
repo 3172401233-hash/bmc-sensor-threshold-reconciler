@@ -1,0 +1,1230 @@
+{
+  "ok": true,
+  "scenario": {
+    "name": "rack-acceptance",
+    "nodes": 48,
+    "duration": 480.0,
+    "event_count": 93030,
+    "label_count": 5
+  },
+  "strict_explicit_clock": {
+    "ok": true,
+    "sla": {
+      "critical_misses": 0,
+      "coverage_misses": 0,
+      "critical_miss_rate": 0.0,
+      "max_critical_latency_seconds": 1.0,
+      "latency_limit_seconds": 2.0,
+      "false_protection_slots": 0,
+      "total_node_slots": 23088,
+      "protected_slots": 4487,
+      "false_action_rate": 0.0,
+      "false_action_rate_limit": 0.005,
+      "spike_offending_messages": 0,
+      "fault_offending_messages": 0,
+      "unjustified_triggers": 0,
+      "control_messages": 6,
+      "control_message_budget": 16,
+      "max_messages_per_window": 1,
+      "coalesced_groups": 2,
+      "budget_merges": 0,
+      "cancelled_common_holds": 24,
+      "retained_state_records": 2053
+    },
+    "critical_checks": [
+      {
+        "incident_id": "I1-masked-overheat",
+        "start": 120.0,
+        "end": 176.0,
+        "nodes": [
+          "node-7"
+        ],
+        "per_node": [
+          {
+            "node": "node-7",
+            "latency": 1.0,
+            "miss": false
+          }
+        ],
+        "max_latency": 1.0
+      },
+      {
+        "incident_id": "I2-local-sustained",
+        "start": 80.0,
+        "end": 116.0,
+        "nodes": [
+          "node-12"
+        ],
+        "per_node": [
+          {
+            "node": "node-12",
+            "latency": 0.0,
+            "miss": false
+          }
+        ],
+        "max_latency": 0.0
+      },
+      {
+        "incident_id": "I3-rack-wide-cooling",
+        "start": 400.0,
+        "end": 480.0,
+        "nodes": [
+          "node-0",
+          "node-1",
+          "node-2",
+          "node-3",
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9",
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13",
+          "node-14",
+          "node-15",
+          "node-16",
+          "node-17",
+          "node-18",
+          "node-19",
+          "node-20",
+          "node-21",
+          "node-22",
+          "node-23",
+          "node-24",
+          "node-25",
+          "node-26",
+          "node-27",
+          "node-28",
+          "node-29",
+          "node-30",
+          "node-31",
+          "node-32",
+          "node-33",
+          "node-34",
+          "node-35",
+          "node-36",
+          "node-37",
+          "node-38",
+          "node-39",
+          "node-40",
+          "node-41",
+          "node-42",
+          "node-43",
+          "node-44",
+          "node-45",
+          "node-46",
+          "node-47"
+        ],
+        "per_node": [
+          {
+            "node": "node-0",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-1",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-2",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-3",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-4",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-5",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-6",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-7",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-8",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-9",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-10",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-11",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-12",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-13",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-14",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-15",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-16",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-17",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-18",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-19",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-20",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-21",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-22",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-23",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-24",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-25",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-26",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-27",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-28",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-29",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-30",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-31",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-32",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-33",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-34",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-35",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-36",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-37",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-38",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-39",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-40",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-41",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-42",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-43",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-44",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-45",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-46",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-47",
+            "latency": 0.0,
+            "miss": false
+          }
+        ],
+        "max_latency": 0.0
+      }
+    ],
+    "spike_checks": [
+      {
+        "incident_id": "S1-common-spike",
+        "offending_messages": [],
+        "cancelled_holds": 24,
+        "watch_advised": true,
+        "pass": true
+      }
+    ],
+    "fault_checks": [
+      {
+        "incident_id": "F1-sensor-fault",
+        "offending_messages": [],
+        "pass": true
+      }
+    ],
+    "budget": {
+      "control_messages": 6,
+      "max_messages_per_window": 1,
+      "quota_per_window": 32,
+      "coalesced_groups": 2,
+      "budget_merges": 0,
+      "cancelled_common_holds": 24,
+      "retained_state_records": 2053,
+      "tracked_nodes": 49,
+      "tracked_sensors": 193
+    },
+    "messages": [
+      {
+        "message_id": 1,
+        "kind": "THROTTLE",
+        "phase": "trigger",
+        "at": 80.0,
+        "targets": [
+          "node-12"
+        ],
+        "scope": "node",
+        "latency_seconds": 0.0,
+        "reason": "node-12 thermal protection for cpu_temp (level=CRITICAL): cpu_temp"
+      },
+      {
+        "message_id": 2,
+        "kind": "SHUTDOWN",
+        "phase": "trigger",
+        "at": 95.0,
+        "targets": [
+          "node-12"
+        ],
+        "scope": "node",
+        "latency_seconds": 15.0,
+        "reason": "shutdown latch: node-12 CRITICAL sustained >= 15s on cpu_temp"
+      },
+      {
+        "message_id": 3,
+        "kind": "THROTTLE",
+        "phase": "trigger",
+        "at": 121.0,
+        "targets": [
+          "node-7"
+        ],
+        "scope": "node",
+        "latency_seconds": 1.0,
+        "reason": "node-7 thermal protection for cpu_temp (level=CRITICAL): cpu_temp"
+      },
+      {
+        "message_id": 4,
+        "kind": "SHUTDOWN",
+        "phase": "trigger",
+        "at": 135.0,
+        "targets": [
+          "node-7"
+        ],
+        "scope": "node",
+        "latency_seconds": 15.0,
+        "reason": "shutdown latch: node-7 CRITICAL sustained >= 15s on cpu_temp,mem_temp,psu_power,psu_temp"
+      },
+      {
+        "message_id": 5,
+        "kind": "THROTTLE",
+        "phase": "trigger",
+        "at": 400.0,
+        "targets": [
+          "node-0",
+          "node-1",
+          "node-10",
+          "node-11",
+          "node-13",
+          "node-14",
+          "node-15",
+          "node-16",
+          "node-17",
+          "node-18",
+          "node-19",
+          "node-2",
+          "node-20",
+          "node-21",
+          "node-22",
+          "node-23",
+          "node-24",
+          "node-25",
+          "node-26",
+          "node-27",
+          "node-28",
+          "node-29",
+          "node-3",
+          "node-30",
+          "node-31",
+          "node-32",
+          "node-33",
+          "node-34",
+          "node-35",
+          "node-36",
+          "node-37",
+          "node-38",
+          "node-39",
+          "node-4",
+          "node-40",
+          "node-41",
+          "node-42",
+          "node-43",
+          "node-44",
+          "node-45",
+          "node-46",
+          "node-47",
+          "node-5",
+          "node-6",
+          "node-8",
+          "node-9"
+        ],
+        "scope": "rack",
+        "latency_seconds": 0.0,
+        "reason": "rack-coalesced THROTTLE across 46 nodes: node-0,node-1,node-10,node-11,node-13,node-14,node-15,node-16,node-17,node-18,node-19,node-2,node-20,node-21,node-22,node-23,node-24,node-25,node-26,node-27,node-28,node-29,node-3,node-30,node-31,node-32,node-33,node-34,node-35,node-36,node-37,node-38,node-39,node-4,node-40,node-41,node-42,node-43,node-44,node-45,node-46,node-47,node-5,node-6,node-8,node-9"
+      },
+      {
+        "message_id": 6,
+        "kind": "SHUTDOWN",
+        "phase": "trigger",
+        "at": 415.0,
+        "targets": [
+          "node-0",
+          "node-1",
+          "node-10",
+          "node-11",
+          "node-13",
+          "node-14",
+          "node-15",
+          "node-16",
+          "node-17",
+          "node-18",
+          "node-19",
+          "node-2",
+          "node-20",
+          "node-21",
+          "node-22",
+          "node-23",
+          "node-24",
+          "node-25",
+          "node-26",
+          "node-27",
+          "node-28",
+          "node-29",
+          "node-3",
+          "node-30",
+          "node-31",
+          "node-32",
+          "node-33",
+          "node-34",
+          "node-35",
+          "node-36",
+          "node-37",
+          "node-38",
+          "node-39",
+          "node-4",
+          "node-40",
+          "node-41",
+          "node-42",
+          "node-43",
+          "node-44",
+          "node-45",
+          "node-46",
+          "node-47",
+          "node-5",
+          "node-6",
+          "node-8",
+          "node-9"
+        ],
+        "scope": "rack",
+        "latency_seconds": 15.0,
+        "reason": "rack-coalesced SHUTDOWN across 46 nodes: node-0,node-1,node-10,node-11,node-13,node-14,node-15,node-16,node-17,node-18,node-19,node-2,node-20,node-21,node-22,node-23,node-24,node-25,node-26,node-27,node-28,node-29,node-3,node-30,node-31,node-32,node-33,node-34,node-35,node-36,node-37,node-38,node-39,node-4,node-40,node-41,node-42,node-43,node-44,node-45,node-46,node-47,node-5,node-6,node-8,node-9"
+      }
+    ],
+    "clock": {
+      "mode": "explicit",
+      "offsets": {
+        "bmc-node-0": -2.007177303047671,
+        "bmc-node-1": 7.608464351463029,
+        "bmc-node-10": -4.916162880217421,
+        "bmc-node-11": -4.931584449992121,
+        "bmc-node-12": 6.148480683279361,
+        "bmc-node-13": -5.470644681066807,
+        "bmc-node-14": 6.488395235774497,
+        "bmc-node-15": 3.763072114122009,
+        "bmc-node-16": -1.130787407588679,
+        "bmc-node-17": 2.0489726119022915,
+        "bmc-node-18": -3.5942154335407945,
+        "bmc-node-19": 1.0396094793609265,
+        "bmc-node-2": 0.679789035521349,
+        "bmc-node-20": -1.0105740037413913,
+        "bmc-node-21": -3.984879683004893,
+        "bmc-node-22": -3.6794947475758377,
+        "bmc-node-23": -4.182756969685885,
+        "bmc-node-24": 4.9701969176725065,
+        "bmc-node-25": -5.586689776726562,
+        "bmc-node-26": 4.074598186084481,
+        "bmc-node-27": 1.2192284542097447,
+        "bmc-node-28": 1.4356885089476688,
+        "bmc-node-29": 6.303885710310279,
+        "bmc-node-3": -3.592579407900706,
+        "bmc-node-30": 6.345672155744449,
+        "bmc-node-31": -1.9609698882364714,
+        "bmc-node-32": -7.41759645243874,
+        "bmc-node-33": 1.236747643115864,
+        "bmc-node-34": 4.715750337582767,
+        "bmc-node-35": 0.03536166027933163,
+        "bmc-node-36": 1.396161760291717,
+        "bmc-node-37": -4.983454758924804,
+        "bmc-node-38": -2.550673305094021,
+        "bmc-node-39": -4.966171935834014,
+        "bmc-node-4": 2.138958646462399,
+        "bmc-node-40": 1.3137552700302333,
+        "bmc-node-41": -6.690171445974814,
+        "bmc-node-42": 4.027493779865079,
+        "bmc-node-43": -1.7228634716307543,
+        "bmc-node-44": 6.810738904853089,
+        "bmc-node-45": 6.584501730346801,
+        "bmc-node-46": -5.9200887794874095,
+        "bmc-node-47": 3.376966019591512,
+        "bmc-node-5": 4.314520116938878,
+        "bmc-node-6": -2.701048054208309,
+        "bmc-node-7": 4.719143989632208,
+        "bmc-node-8": 4.325054912595263,
+        "bmc-node-9": 5.5107407264639825,
+        "bmc-rack": -3.396238593077756,
+        "bmc-rmc": 4.2954868917454405
+      },
+      "residual_seconds": 0.0
+    }
+  },
+  "auto_clock_alignment": {
+    "ok": false,
+    "sla": {
+      "critical_misses": 0,
+      "coverage_misses": 0,
+      "critical_miss_rate": 0.0,
+      "max_critical_latency_seconds": 2.04,
+      "latency_limit_seconds": 2.0,
+      "false_protection_slots": 0,
+      "total_node_slots": 23088,
+      "protected_slots": 4391,
+      "false_action_rate": 0.0,
+      "false_action_rate_limit": 0.005,
+      "spike_offending_messages": 0,
+      "fault_offending_messages": 0,
+      "unjustified_triggers": 0,
+      "control_messages": 6,
+      "control_message_budget": 16,
+      "max_messages_per_window": 1,
+      "coalesced_groups": 2,
+      "budget_merges": 0,
+      "cancelled_common_holds": 24,
+      "retained_state_records": 2053
+    },
+    "critical_checks": [
+      {
+        "incident_id": "I1-masked-overheat",
+        "start": 120.0,
+        "end": 176.0,
+        "nodes": [
+          "node-7"
+        ],
+        "per_node": [
+          {
+            "node": "node-7",
+            "latency": 2.04,
+            "miss": false
+          }
+        ],
+        "max_latency": 2.04
+      },
+      {
+        "incident_id": "I2-local-sustained",
+        "start": 80.0,
+        "end": 116.0,
+        "nodes": [
+          "node-12"
+        ],
+        "per_node": [
+          {
+            "node": "node-12",
+            "latency": 1.04,
+            "miss": false
+          }
+        ],
+        "max_latency": 1.04
+      },
+      {
+        "incident_id": "I3-rack-wide-cooling",
+        "start": 400.0,
+        "end": 480.0,
+        "nodes": [
+          "node-0",
+          "node-1",
+          "node-2",
+          "node-3",
+          "node-4",
+          "node-5",
+          "node-6",
+          "node-7",
+          "node-8",
+          "node-9",
+          "node-10",
+          "node-11",
+          "node-12",
+          "node-13",
+          "node-14",
+          "node-15",
+          "node-16",
+          "node-17",
+          "node-18",
+          "node-19",
+          "node-20",
+          "node-21",
+          "node-22",
+          "node-23",
+          "node-24",
+          "node-25",
+          "node-26",
+          "node-27",
+          "node-28",
+          "node-29",
+          "node-30",
+          "node-31",
+          "node-32",
+          "node-33",
+          "node-34",
+          "node-35",
+          "node-36",
+          "node-37",
+          "node-38",
+          "node-39",
+          "node-40",
+          "node-41",
+          "node-42",
+          "node-43",
+          "node-44",
+          "node-45",
+          "node-46",
+          "node-47"
+        ],
+        "per_node": [
+          {
+            "node": "node-0",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-1",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-2",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-3",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-4",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-5",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-6",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-7",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-8",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-9",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-10",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-11",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-12",
+            "latency": 0.0,
+            "miss": false
+          },
+          {
+            "node": "node-13",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-14",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-15",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-16",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-17",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-18",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-19",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-20",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-21",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-22",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-23",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-24",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-25",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-26",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-27",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-28",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-29",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-30",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-31",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-32",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-33",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-34",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-35",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-36",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-37",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-38",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-39",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-40",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-41",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-42",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-43",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-44",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-45",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-46",
+            "latency": 1.04,
+            "miss": false
+          },
+          {
+            "node": "node-47",
+            "latency": 1.04,
+            "miss": false
+          }
+        ],
+        "max_latency": 1.04
+      }
+    ],
+    "spike_checks": [
+      {
+        "incident_id": "S1-common-spike",
+        "offending_messages": [],
+        "cancelled_holds": 24,
+        "watch_advised": true,
+        "pass": true
+      }
+    ],
+    "fault_checks": [
+      {
+        "incident_id": "F1-sensor-fault",
+        "offending_messages": [],
+        "pass": true
+      }
+    ],
+    "budget": {
+      "control_messages": 6,
+      "max_messages_per_window": 1,
+      "quota_per_window": 32,
+      "coalesced_groups": 2,
+      "budget_merges": 0,
+      "cancelled_common_holds": 24,
+      "retained_state_records": 2053,
+      "tracked_nodes": 49,
+      "tracked_sensors": 193
+    },
+    "messages": [
+      {
+        "message_id": 1,
+        "kind": "THROTTLE",
+        "phase": "trigger",
+        "at": 81.039609,
+        "targets": [
+          "node-12"
+        ],
+        "scope": "node",
+        "latency_seconds": 0.0,
+        "reason": "node-12 thermal protection for cpu_temp (level=CRITICAL): cpu_temp"
+      },
+      {
+        "message_id": 2,
+        "kind": "SHUTDOWN",
+        "phase": "trigger",
+        "at": 96.039609,
+        "targets": [
+          "node-12"
+        ],
+        "scope": "node",
+        "latency_seconds": 15.0,
+        "reason": "shutdown latch: node-12 CRITICAL sustained >= 15s on cpu_temp"
+      },
+      {
+        "message_id": 3,
+        "kind": "THROTTLE",
+        "phase": "trigger",
+        "at": 122.039609,
+        "targets": [
+          "node-7"
+        ],
+        "scope": "node",
+        "latency_seconds": 1.0,
+        "reason": "node-7 thermal protection for cpu_temp (level=CRITICAL): cpu_temp"
+      },
+      {
+        "message_id": 4,
+        "kind": "SHUTDOWN",
+        "phase": "trigger",
+        "at": 141.039609,
+        "targets": [
+          "node-7"
+        ],
+        "scope": "node",
+        "latency_seconds": 20.0,
+        "reason": "shutdown latch: node-7 CRITICAL sustained >= 15s on cpu_temp,mem_temp,psu_power,psu_temp"
+      },
+      {
+        "message_id": 5,
+        "kind": "THROTTLE",
+        "phase": "trigger",
+        "at": 401.039609,
+        "targets": [
+          "node-0",
+          "node-1",
+          "node-10",
+          "node-11",
+          "node-13",
+          "node-14",
+          "node-15",
+          "node-16",
+          "node-17",
+          "node-18",
+          "node-19",
+          "node-2",
+          "node-20",
+          "node-21",
+          "node-22",
+          "node-23",
+          "node-24",
+          "node-25",
+          "node-26",
+          "node-27",
+          "node-28",
+          "node-29",
+          "node-3",
+          "node-30",
+          "node-31",
+          "node-32",
+          "node-33",
+          "node-34",
+          "node-35",
+          "node-36",
+          "node-37",
+          "node-38",
+          "node-39",
+          "node-4",
+          "node-40",
+          "node-41",
+          "node-42",
+          "node-43",
+          "node-44",
+          "node-45",
+          "node-46",
+          "node-47",
+          "node-5",
+          "node-6",
+          "node-8",
+          "node-9"
+        ],
+        "scope": "rack",
+        "latency_seconds": 0.0,
+        "reason": "rack-coalesced THROTTLE across 46 nodes: node-0,node-1,node-10,node-11,node-13,node-14,node-15,node-16,node-17,node-18,node-19,node-2,node-20,node-21,node-22,node-23,node-24,node-25,node-26,node-27,node-28,node-29,node-3,node-30,node-31,node-32,node-33,node-34,node-35,node-36,node-37,node-38,node-39,node-4,node-40,node-41,node-42,node-43,node-44,node-45,node-46,node-47,node-5,node-6,node-8,node-9"
+      },
+      {
+        "message_id": 6,
+        "kind": "SHUTDOWN",
+        "phase": "trigger",
+        "at": 416.039609,
+        "targets": [
+          "node-0",
+          "node-1",
+          "node-10",
+          "node-11",
+          "node-13",
+          "node-14",
+          "node-15",
+          "node-16",
+          "node-17",
+          "node-18",
+          "node-19",
+          "node-2",
+          "node-20",
+          "node-21",
+          "node-22",
+          "node-23",
+          "node-24",
+          "node-25",
+          "node-26",
+          "node-27",
+          "node-28",
+          "node-29",
+          "node-3",
+          "node-30",
+          "node-31",
+          "node-32",
+          "node-33",
+          "node-34",
+          "node-35",
+          "node-36",
+          "node-37",
+          "node-38",
+          "node-39",
+          "node-4",
+          "node-40",
+          "node-41",
+          "node-42",
+          "node-43",
+          "node-44",
+          "node-45",
+          "node-46",
+          "node-47",
+          "node-5",
+          "node-6",
+          "node-8",
+          "node-9"
+        ],
+        "scope": "rack",
+        "latency_seconds": 15.0,
+        "reason": "rack-coalesced SHUTDOWN across 46 nodes: node-0,node-1,node-10,node-11,node-13,node-14,node-15,node-16,node-17,node-18,node-19,node-2,node-20,node-21,node-22,node-23,node-24,node-25,node-26,node-27,node-28,node-29,node-3,node-30,node-31,node-32,node-33,node-34,node-35,node-36,node-37,node-38,node-39,node-4,node-40,node-41,node-42,node-43,node-44,node-45,node-46,node-47,node-5,node-6,node-8,node-9"
+      }
+    ],
+    "clock": {
+      "mode": "auto",
+      "offsets": {
+        "bmc-node-0": -3.046786,
+        "bmc-node-1": 6.568855,
+        "bmc-node-10": -5.955772,
+        "bmc-node-11": -5.971193,
+        "bmc-node-12": 5.108872,
+        "bmc-node-13": -6.510254,
+        "bmc-node-14": 5.448786,
+        "bmc-node-15": 2.723463,
+        "bmc-node-16": -2.170396,
+        "bmc-node-17": 1.009364,
+        "bmc-node-18": -4.633824,
+        "bmc-node-19": 0.0,
+        "bmc-node-2": -0.35982,
+        "bmc-node-20": -2.050183,
+        "bmc-node-21": -5.024489,
+        "bmc-node-22": -4.719104,
+        "bmc-node-23": -5.222366,
+        "bmc-node-24": 3.930588,
+        "bmc-node-25": -6.626299,
+        "bmc-node-26": 3.034989,
+        "bmc-node-27": 0.179619,
+        "bmc-node-28": 0.39608,
+        "bmc-node-29": 5.264277,
+        "bmc-node-3": -4.632188,
+        "bmc-node-30": 5.306063,
+        "bmc-node-31": -3.000579,
+        "bmc-node-32": -8.457205,
+        "bmc-node-33": 0.197139,
+        "bmc-node-34": 3.676141,
+        "bmc-node-35": -1.004247,
+        "bmc-node-36": 0.356553,
+        "bmc-node-37": -6.023064,
+        "bmc-node-38": -3.590282,
+        "bmc-node-39": -6.005781,
+        "bmc-node-4": 1.09935,
+        "bmc-node-40": 0.274146,
+        "bmc-node-41": -7.72978,
+        "bmc-node-42": 2.987885,
+        "bmc-node-43": -2.762472,
+        "bmc-node-44": 5.77113,
+        "bmc-node-45": 5.544893,
+        "bmc-node-46": -6.959698,
+        "bmc-node-47": 2.337357,
+        "bmc-node-5": 3.274911,
+        "bmc-node-6": -3.740657,
+        "bmc-node-7": 3.679535,
+        "bmc-node-8": 3.285446,
+        "bmc-node-9": 4.471132,
+        "bmc-rack": -4.435848,
+        "bmc-rmc": 0.0
+      },
+      "residual_seconds": 0.0,
+      "alignment": {
+        "relative_mae_seconds": 0.065,
+        "offset_bias_seconds": -1.04,
+        "sources": 50
+      }
+    }
+  },
+  "memory_stress": {
+    "streamed_events": 241200,
+    "peak_traced_bytes": 2358002,
+    "current_traced_bytes": 2338771,
+    "retained_state_records": 7800,
+    "control_messages": 0
+  }
+}
